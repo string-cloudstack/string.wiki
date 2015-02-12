@@ -134,7 +134,7 @@ body {margin-top: 0px;margin-left: 0px;}
 <BODY>
 <DIV id="page_1">
 <DIV id="dimg1">
-<IMG src="/images/StringProjectV21x1.jpg" id="img1">
+<IMG src="![](https://github.com/string-cloudstack/string/blob/master/images/StringProjectV21x1.jpg)" id="img1">
 </DIV>
 
 
