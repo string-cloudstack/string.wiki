@@ -2,7 +2,6 @@
 <HEAD>
 <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <META http-equiv="X-UA-Compatible" content="IE=8">
-<TITLE>Created by BCL easyConverter SDK 3 (HTML Version)</TITLE>
 <STYLE type="text/css">
 
 body {margin-top: 0px;margin-left: 0px;}
